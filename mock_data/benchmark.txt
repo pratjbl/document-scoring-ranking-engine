@@ -1,0 +1,10 @@
+Senior Backend Engineer — Distributed Systems
+
+We are looking for an engineer with deep experience in Python, asynchronous
+systems, and distributed data pipelines. The ideal candidate has shipped
+production services using FastAPI or gRPC, has worked with Kafka or
+RabbitMQ for event-driven workflows, and is comfortable with Kubernetes
+deployments on AWS or GCP. Familiarity with PostgreSQL, Redis, and
+observability tooling (Prometheus, Grafana, OpenTelemetry) is required.
+Bonus: experience with LLM inference services, vector databases, or
+real-time streaming.

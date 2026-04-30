@@ -1,0 +1,3 @@
+Frontend engineer focused on React, TypeScript, and design systems. Built
+component libraries used by 30+ internal teams. Some Node.js experience
+for BFF endpoints. No backend distributed systems experience.

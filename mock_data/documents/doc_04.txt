@@ -1,0 +1,3 @@
+Data scientist specializing in classical ML and forecasting. Heavy use of
+pandas, scikit-learn, XGBoost. Some Python service deployment via Flask.
+No Kubernetes or Kafka exposure.

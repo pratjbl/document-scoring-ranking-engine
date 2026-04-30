@@ -1,0 +1,4 @@
+Distributed systems engineer. Python and Go. Built gRPC microservices on
+GKE, used RabbitMQ extensively, ran PostgreSQL clusters with Patroni.
+Integrated Prometheus, Grafana, OpenTelemetry across 40+ services.
+Designed a streaming feature store backed by Redis Streams.

@@ -1,0 +1,5 @@
+Backend engineer with 6 years of Python experience. Built FastAPI services
+processing 10k req/s, deployed on Kubernetes (EKS). Designed Kafka-based
+event pipelines for real-time analytics. Fluent with PostgreSQL, Redis,
+Prometheus, Grafana, and OpenTelemetry. Recently shipped an LLM inference
+gateway with vector database routing.

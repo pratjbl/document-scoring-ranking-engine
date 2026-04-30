@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-04-30T21:31:07.106882Z",
+  "model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "lora_adapter": null,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "benchmark_chars": 564,
+  "document_count": 4,
+  "results": [
+    {
+      "id": "doc_01",
+      "path": "mock_data/documents/doc_01.txt",
+      "score": 0.622338,
+      "justification": "Alignment score 0.622. Overlapping concepts: with, engineer, for, experience.",
+      "rank": 1
+    },
+    {
+      "id": "doc_03",
+      "path": "mock_data/documents/doc_03.txt",
+      "score": 0.481088,
+      "justification": "Alignment score 0.481. Overlapping concepts: with, and, engineer, distributed, systems.",
+      "rank": 2
+    },
+    {
+      "id": "doc_02",
+      "path": "mock_data/documents/doc_02.txt",
+      "score": 0.290132,
+      "justification": "Alignment score 0.290. Overlapping concepts: and, engineer, systems, for, experience.",
+      "rank": 3
+    },
+    {
+      "id": "doc_04",
+      "path": "mock_data/documents/doc_04.txt",
+      "score": 0.234868,
+      "justification": "Alignment score 0.235. Overlapping concepts: and.",
+      "rank": 4
+    }
+  ]
+}
